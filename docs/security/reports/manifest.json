@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "files": {
     "src/ledgerly/core/crypto/random.ts": "8746e169c1c505678467273980aa6852aefa3525327f4ffc1b663e56fa03ddcf",
     "src/ledgerly/core/crypto/bytes.ts": "960290914a4c7f35e6bee0694f815a38f0f6cfa2f1c0ff4028a9dc13709765fe",
